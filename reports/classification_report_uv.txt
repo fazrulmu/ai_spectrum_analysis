@@ -1,0 +1,13 @@
+                   precision    recall  f1-score   support
+
+    aromatic_ring       0.68      1.00      0.81        13
+   carbonyl_group       0.68      1.00      0.81        13
+  charge_transfer       0.00      0.00      0.00         3
+conjugated_system       0.96      1.00      0.98        22
+   heteroaromatic       0.95      0.95      0.95        20
+   no_chromophore       0.00      0.00      0.00         1
+
+        micro avg       0.82      0.93      0.87        72
+        macro avg       0.55      0.66      0.59        72
+     weighted avg       0.80      0.93      0.86        72
+      samples avg       0.80      0.90      0.83        72

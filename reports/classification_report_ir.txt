@@ -1,0 +1,16 @@
+                          precision    recall  f1-score   support
+
+               alkane_ch       0.50      1.00      0.67         3
+        amine_nh_primary       0.00      0.00      0.00         1
+      amine_nh_secondary       0.00      0.00      0.00         1
+      aromatic_alkene_ch       0.00      0.00      0.00         3
+             aromatic_cc       0.50      1.00      0.67         3
+             carbonyl_co       0.00      0.00      0.00         2
+carboxylic_acid_combined       0.00      0.00      0.00         0
+      carboxylic_acid_oh       0.50      1.00      0.67         3
+     no_functional_group       0.00      0.00      0.00         0
+
+               micro avg       0.50      0.56      0.53        16
+               macro avg       0.17      0.33      0.22        16
+            weighted avg       0.28      0.56      0.38        16
+             samples avg       0.50      0.49      0.48        16
